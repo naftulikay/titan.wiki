@@ -1,5 +1,6 @@
 ## On NAT Instances
 
+ - Prove that I am able to reach other local network resources.
  - Prove that I am able to reach the internet.
  - Prove that my IP is constant as I access the internet (IPv4/IPv6)
 
